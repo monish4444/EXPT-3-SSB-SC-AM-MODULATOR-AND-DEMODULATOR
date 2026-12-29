@@ -52,4 +52,5 @@ demodulation.
 <img width="1599" height="1429" alt="image" src="https://github.com/user-attachments/assets/f67130ee-a6ea-4f6a-aa7b-d75786cd79a1" />
 
 # RESULT
-![Uploading image.png…]()
+<img width="880" height="1280" alt="image" src="https://github.com/user-attachments/assets/d241af83-1c31-44f1-afe6-307d24f7e823" />
+
